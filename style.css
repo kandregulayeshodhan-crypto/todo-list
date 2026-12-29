@@ -1,0 +1,188 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  background-color: darkblue;
+  padding: 10px;
+}
+
+/* Large screens - Desktops */
+
+.todo-app {
+  width: 100%;
+  max-width: 550px;
+  background: white;
+  margin: 100px auto 20px;
+  padding: 40px 30px 70px;
+  border-radius: 10px;
+}
+
+.title-section {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.title-section h2 {
+  color: darkcyan;
+}
+
+.title-section img {
+  width: 32px;
+  margin-left: 32px;
+}
+
+.row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  background-color: white;
+  margin-bottom: 25px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  border-radius: 20px;
+  background-color: beige;
+  padding: 10px;
+  user-select: text;
+  font-size: 14px;
+  margin-left: 4px;
+  margin-right: 10px;
+}
+
+input::selection {
+  background: transparent;
+  color: inherit;
+}
+
+button {
+  border: none;
+  border-radius: 3px;
+  margin-left: 15px;
+  outline: none;
+  background-color: green;
+  color: white;
+  font-size: 15px;
+  padding: 6px 20px;
+  cursor: pointer;
+}
+
+ul li {
+  list-style: none;
+  font-size: 17px;
+  padding: 12px 8px 12px 50px;
+  cursor: pointer;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+ul li::before {
+  content: '';
+  position: absolute;
+  height: 28px;
+  width: 28px;
+  border-radius: 50%;
+  background-image: url(/images/unchecked.png);
+  background-size: cover;
+  background-position: center;
+  top: 8px;
+  left: 8px;
+}
+
+ul li.checked {
+  color: darkgray;
+  text-decoration: line-through;
+}
+
+ul li.checked::before {
+  background-image: url(/images/checked.png);
+}
+
+ul li small.task-date {
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 12px;
+  color: gray;
+  white-space: nowrap;
+}
+
+ul li span {
+  position: absolute;
+  right: 0;
+  top: 5px;
+  width: 40px;
+  height: 40px;
+  font-size: 22px;
+  color: gray;
+  line-height: 40px;
+  text-align: center;
+  border-radius: 50%;
+  text-decoration: none;
+}
+
+ul li span:hover {
+  background: whitesmoke;
+}
+
+/* Medium screens - Tablets */
+
+@media (max-width: 768px) {
+  .todo-app {
+    max-width: 90%;
+    margin: 70px auto 20px;
+    padding: 35px 25px 60px;
+  }
+}
+
+/* Smaller screens Mobile phones */
+
+@media (max-width: 480px) {
+  .todo-app {
+    max-width: 100%;
+    margin: 30px auto 20px;
+    padding: 25px 15px 50px;
+  }
+
+  .row {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .row .input-box,
+  .row .due-date-input {
+    flex: 1 1 100%;
+    width: 100%;
+    margin: 0;
+  }
+
+  .row button {
+    width: 100%;
+    margin: 0;
+  }
+
+  .title-section h2 {
+    font-size: 24px;
+  }
+
+  ul li {
+    font-size: 15px;
+  }
+
+  ul li small.task-date {
+    font-size: 13px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
