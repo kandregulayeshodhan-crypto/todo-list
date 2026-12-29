@@ -23,7 +23,7 @@ A simple and responsive To-Do List application built using HTML, CSS, and JavaSc
 1. Clone this repository.
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/kandregulayeshodhan-crypto/todo-list.git
    ```
 
 2. Open the project folder in VS Code.
