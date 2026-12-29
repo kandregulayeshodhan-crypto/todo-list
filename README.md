@@ -2,6 +2,10 @@
 
 A simple and responsive To-Do List application built using HTML, CSS, and JavaScript. It helps users manage their daily tasks by adding tasks, setting due dates, marking tasks as completed, and deleting tasks.
 
+Live-Demo:
+
+https://kandregulayeshodhan-crypto.github.io/todo-list/
+
 ## Features
 
 - **Add Tasks:** Add new tasks to the list.
