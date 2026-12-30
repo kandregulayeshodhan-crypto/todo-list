@@ -5,10 +5,13 @@
   box-sizing: border-box;
 }
 
+body {
+background-color: darkblue;
+}
+
 .container {
   width: 100%;
   min-height: 100vh;
-  background-color: darkblue;
   padding: 10px;
 }
 
